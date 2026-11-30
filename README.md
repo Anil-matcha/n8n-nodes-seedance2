@@ -1,5 +1,7 @@
 # n8n-nodes-seedance2: ByteDance Seedance 2.0 & Seedance 2 Mini AI Video Generation Node for n8n
 
+> **Seedance 3.0 API (Seedance 3 API):** the [Seedance 3.0 API developer guide](https://github.com/Anil-matcha/Seedance-3-API) is the place to follow Seedance 3 access through [MuAPI](https://muapi.ai/seedance-3), which currently lists it as coming soon. Get a MuAPI key at [muapi.ai/access-keys](https://muapi.ai/access-keys). Seedance 3.0 Spicy has not been announced; Seedance 2.5 and 2 work today.
+
 Integrate **ByteDance Seedance 2.0** and **Seedance 2 Mini** into your **n8n** workflows for high-quality **AI video generation**. This community node allows you to automate **Text-to-Video**, **Image-to-Video**, **Video Extension**, and the new lightweight **Seedance 2 Mini** model directly within your no-code automation pipeline. If you are just looking for the Python API check this [Seedance 2 API](https://github.com/Anil-matcha/Seedance-2-API)
 
 ![Seedance 2.0 n8n Node](https://muapi.ai/muapi-logo.svg?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance2)
